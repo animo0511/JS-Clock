@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Beautiful world clock with multiple timezones, analog and digital displays, and dark/light themes">
+    <title>World Clock - Time Across The Globe</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <h1>🌍 World Clock</h1>
+        <p class="subtitle">Track time across the globe with style</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div id="dropdownBtn" class="dropdown">Select Timezone ▼</div>
+        <div id="themeToggle">🌙</div>
+    </nav>
+
+    <!-- Country Selection Dropdown -->
+    <div id="countryList" class="collapse">
+        <div class="country" data-zone="Asia/Kolkata">🇮🇳 India (Mumbai)</div>
+        <div class="country" data-zone="America/New_York">🇺🇸 USA (New York)</div>
+        <div class="country" data-zone="America/Los_Angeles">🇺🇸 USA (Los Angeles)</div>
+        <div class="country" data-zone="Europe/London">🇬🇧 United Kingdom</div>
+        <div class="country" data-zone="Asia/Tokyo">🇯🇵 Japan (Tokyo)</div>
+        <div class="country" data-zone="Asia/Dubai">🇦🇪 UAE (Dubai)</div>
+        <div class="country" data-zone="Australia/Sydney">🇦🇺 Australia (Sydney)</div>
+        <div class="country" data-zone="Europe/Paris">🇫🇷 France (Paris)</div>
+        <div class="country" data-zone="Asia/Singapore">🇸🇬 Singapore</div>
+        <div class="country" data-zone="Asia/Shanghai">🇨🇳 China (Shanghai)</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Clock Mode Selection -->
+        <section id="clockModeBox">
+            <h3>Clock Display Mode</h3>
+            <div class="mode-buttons">
+                <div class="mode-btn active" data-mode="digital">📱 Digital</div>
+                <div class="mode-btn" data-mode="analog">🕐 Analog</div>
+                <div class="mode-btn" data-mode="both">⚡ Both</div>
+            </div>
+        </section>
+
+        <!-- Digital Clock Display -->
+        <section class="clock-container">
+            <div id="clock">--:--:--</div>
+            <div id="date">--</div>
+        </section>
+
+        <!-- Analog Clock Container -->
+        <div id="analogContainer" style="display:none;">
+            <div id="analogClock">
+                <!-- Hour markers will be added by JavaScript -->
+                <div class="hand hour-hand"></div>
+                <div class="hand minute-hand"></div>
+                <div class="hand second-hand"></div>
+                <div class="center-dot"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
